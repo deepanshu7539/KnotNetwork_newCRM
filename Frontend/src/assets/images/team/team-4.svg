@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" version="1.1" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+ <rect width="400" height="400" fill="#f0f0f0"/>
+ <g fill="#999">
+  <circle cx="200" cy="150" r="60"/>
+  <path d="m200 220c-60 0-100 35-100 85 0 25 140 25 200 0 0-50-40-85-100-85z"/>
+ </g>
+ <text x="200" y="350" text-anchor="middle" font-family="Arial" font-size="24" fill="#666">Team Member 4</text>
+</svg>
